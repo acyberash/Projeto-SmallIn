@@ -77,25 +77,25 @@ Snapshots e Backups:
 
 Foi criada uma página fake do LinkedIn, porém na plataforma real existe esta aba e muitos hackers (Éticos ou não) utilizam dela para encontrar colaboradores, informações da empresa, etc. A busca foi feita sem utilizar nenhuma ferramenta OSINT, pois o nosso atacante já tinha um prévio conhecimento da empresa e do que estava buscando.
 
-![SmallIn](midia/LinkedIn-Fake.png)
+![SmallIn](midia/LinkedIn-Fake.jpg)
 
 [Wordlists](evidencias/02-Wordlists)
 
 As wordlists de users e senhas foram criadas considerando o padrão de nomes de usuário e senhas que a maioria das organizações usam e os que estavam no perfil público da empresa vítima. Elas são simples pois se trata de um projeto educacional.
 
-![alt text](midia/Wordlists.jpg)
+![alt text](midia/Wordlists.jpeg)
 
 [BruteForce](evidencias/03-BruteForce)
 
 O brute force foi realizado utilizando as ferramentas do Kali Linux: Metasploit, Medusa e Hydra.
 
-![alt text](midia/BruteForce.png)
+![alt text](midia/BruteForce.jpg)
 
 [Exfiltração](evidencias/04-Exfiltracao)
 
 Após acessar a máquina da vítima o atacante baixou todos os documentos confidenciais que conseguiu acessar.
 
-![alt text](midia/Exfiltracao.png)
+![alt text](midia/Exfiltracao.jpg)
 
 [Phishing](evidencias/05-Phishing)
 
